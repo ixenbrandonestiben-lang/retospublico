@@ -1,24 +1,24 @@
-# * retospublico
+# Calculadora nutricional
 
-calculadora nutricional
+Programa de consola que estima las calorías de un alimento a partir de sus gramos de proteína, carbohidratos y grasa. Usa los factores generales de 4 kcal/g para proteína y carbohidratos y 9 kcal/g para grasa.
 
-# * descripcion
+## Requisitos
 
-Una calculadora basicaa para obtener el total de calorias del alimento, esta aplicando funciones basicas.
+- Python 3.8 o posterior.
+- No requiere dependencias externas.
 
-# * como funciona
-Este proyento funciona como una calculadora que tiene una funcion unicamente para calcualar el total de calorias de un alimento empaquetado.
-# * herramientas
-Python
+## Ejecución
 
-Github
+```bash
+python3 main.py
+```
 
-Visual Studio Code
+Ingresa el nombre del alimento y las cantidades en gramos. Se aceptan valores iguales o mayores que cero; las entradas inválidas se informan sin bloquear el programa.
 
-# * vista previa
+## Pruebas
 
+```bash
+python3 -m unittest -v
+```
 
-# * autor
-
-Estiben Ixen
-
+El resultado es una estimación basada únicamente en esos tres macronutrientes y puede diferir del etiquetado nutricional del producto.
